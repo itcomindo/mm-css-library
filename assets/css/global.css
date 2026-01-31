@@ -19,29 +19,24 @@
   font-weight: 700;
   src: url("/wp-content/themes/default/assets/fonts/plus-jakarta-sans-v12-latin-700.woff2") format("woff2");
 }
-*,
-*::before,
-*::after {
-  margin: 0;
-  padding: 0;
-  -webkit-box-sizing: border-box;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: "Plus Jakarta Sans", sans-serif;
-  background-color: #ffffff;
-  color: #121212;
-  line-height: 1.6;
-  font-size: 14px;
-}
-@media (min-width: 640px) {
-  body {
-    font-size: 16px;
-  }
-}
-
 :root {
+  --font-text-primary: Plus Jakarta Sans, sans-serif;
+  --font-heading-primary: Plus Jakarta Sans, sans-serif;
+  --clamp-1: clamp(0.75rem, 0.875rem + 0.5vw, 1.25rem);
+  --clamp-2: clamp(0.875rem, 1rem + 0.5vw, 1.5rem);
+  --clamp-3: clamp(1rem, 1.125rem + 0.5vw, 1.75rem);
+  --clamp-4: clamp(1.125rem, 1.25rem + 0.5vw, 2rem);
+  --clamp-5: clamp(1.25rem, 1.375rem + 0.5vw, 2.25rem);
+  --clamp-6: clamp(1.375rem, 1.5rem + 0.5vw, 2.5rem);
+  --clamp-7: clamp(1.5rem, 1.625rem + 0.5vw, 2.75rem);
+  --clamp-8: clamp(1.625rem, 1.75rem + 0.5vw, 3rem);
+  --clamp-9: clamp(1.75rem, 1.875rem + 0.5vw, 3.25rem);
+  --clamp-10: clamp(1.875rem, 2rem + 0.5vw, 3.5rem);
+  --clamp-11: clamp(2rem, 2.125rem + 0.5vw, 3.75rem);
+  --clamp-12: clamp(2.125rem, 2.25rem + 0.5vw, 4rem);
+  --clamp-13: clamp(2.25rem, 2.375rem + 0.5vw, 4.25rem);
+  --clamp-14: clamp(2.375rem, 2.5rem + 0.5vw, 4.5rem);
+  --clamp-15: clamp(2.5rem, 2.625rem + 0.5vw, 4.75rem);
   --cp-bg-primary: #ffffff;
   --cp-bg-secondary: #f9f9f9;
   --cp-text-primary: #121212;
@@ -80,82 +75,26 @@ body {
   --rgba-dark-9: rgba(0, 0, 0, 0.9);
 }
 
-section.section {
-  width: 100%;
-}
-section.section.sm {
-  padding-top: 1rem;
-  padding-bottom: 1rem;
-}
-section.section.md {
-  padding-top: 2rem;
-  padding-bottom: 2rem;
-}
-section.section.lg {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-section.section.xl {
-  padding-top: 6rem;
-  padding-bottom: 6rem;
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
 }
 
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 1rem;
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #ffffff;
+  color: #121212;
+  line-height: 1.6;
+  font-size: 14px;
 }
-
-.gap-025 {
-  gap: 0.25rem;
-}
-
-.gap-05 {
-  gap: 0.5rem;
-}
-
-.gap-075 {
-  gap: 0.75rem;
-}
-
-.gap-1 {
-  gap: 1rem;
-}
-
-.gap-2 {
-  gap: 2rem;
-}
-
-.gap-3 {
-  gap: 3rem;
-}
-
-.gap-4 {
-  gap: 4rem;
-}
-
-.gap-5 {
-  gap: 5rem;
-}
-
-:root {
-  --font-text-primary: Plus Jakarta Sans, sans-serif;
-  --font-heading-primary: Plus Jakarta Sans, sans-serif;
-  --clamp-1: clamp(0.75rem, 0.875rem + 0.5vw, 1.25rem);
-  --clamp-2: clamp(0.875rem, 1rem + 0.5vw, 1.5rem);
-  --clamp-3: clamp(1rem, 1.125rem + 0.5vw, 1.75rem);
-  --clamp-4: clamp(1.125rem, 1.25rem + 0.5vw, 2rem);
-  --clamp-5: clamp(1.25rem, 1.375rem + 0.5vw, 2.25rem);
-  --clamp-6: clamp(1.375rem, 1.5rem + 0.5vw, 2.5rem);
-  --clamp-7: clamp(1.5rem, 1.625rem + 0.5vw, 2.75rem);
-  --clamp-8: clamp(1.625rem, 1.75rem + 0.5vw, 3rem);
-  --clamp-9: clamp(1.75rem, 1.875rem + 0.5vw, 3.25rem);
-  --clamp-10: clamp(1.875rem, 2rem + 0.5vw, 3.5rem);
-  --clamp-11: clamp(2rem, 2.125rem + 0.5vw, 3.75rem);
-  --clamp-12: clamp(2.125rem, 2.25rem + 0.5vw, 4rem);
-  --clamp-13: clamp(2.25rem, 2.375rem + 0.5vw, 4.25rem);
-  --clamp-14: clamp(2.375rem, 2.5rem + 0.5vw, 4.5rem);
-  --clamp-15: clamp(2.5rem, 2.625rem + 0.5vw, 4.75rem);
+@media (min-width: 640px) {
+  body {
+    font-size: 16px;
+  }
 }
 
 a {
@@ -248,6 +187,64 @@ p {
 
 .text-justify {
   text-align: justify;
+}
+
+section.section {
+  width: 100%;
+}
+section.section.sm {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+section.section.md {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+section.section.lg {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+section.section.xl {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.gap-025 {
+  gap: 0.25rem;
+}
+
+.gap-05 {
+  gap: 0.5rem;
+}
+
+.gap-075 {
+  gap: 0.75rem;
+}
+
+.gap-1 {
+  gap: 1rem;
+}
+
+.gap-2 {
+  gap: 2rem;
+}
+
+.gap-3 {
+  gap: 3rem;
+}
+
+.gap-4 {
+  gap: 4rem;
+}
+
+.gap-5 {
+  gap: 5rem;
 }
 
 ul,

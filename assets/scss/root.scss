@@ -1,5 +1,24 @@
 @use "vars" as *;
+
+// @remind Responsive font size utilities using clamp
 :root {
+  --font-text-primary: #{$font-text-primary};
+  --font-heading-primary: #{$font-heading-primary};
+  --clamp-1: clamp(0.75rem, 0.875rem + 0.5vw, 1.25rem);
+  --clamp-2: clamp(0.875rem, 1rem + 0.5vw, 1.5rem);
+  --clamp-3: clamp(1rem, 1.125rem + 0.5vw, 1.75rem);
+  --clamp-4: clamp(1.125rem, 1.25rem + 0.5vw, 2rem);
+  --clamp-5: clamp(1.25rem, 1.375rem + 0.5vw, 2.25rem);
+  --clamp-6: clamp(1.375rem, 1.5rem + 0.5vw, 2.5rem);
+  --clamp-7: clamp(1.5rem, 1.625rem + 0.5vw, 2.75rem);
+  --clamp-8: clamp(1.625rem, 1.75rem + 0.5vw, 3rem);
+  --clamp-9: clamp(1.75rem, 1.875rem + 0.5vw, 3.25rem);
+  --clamp-10: clamp(1.875rem, 2rem + 0.5vw, 3.5rem);
+  --clamp-11: clamp(2rem, 2.125rem + 0.5vw, 3.75rem);
+  --clamp-12: clamp(2.125rem, 2.25rem + 0.5vw, 4rem);
+  --clamp-13: clamp(2.25rem, 2.375rem + 0.5vw, 4.25rem);
+  --clamp-14: clamp(2.375rem, 2.5rem + 0.5vw, 4.5rem);
+  --clamp-15: clamp(2.5rem, 2.625rem + 0.5vw, 4.75rem);
   --cp-bg-primary: #{$cp-bg-primary};
   --cp-bg-secondary: #{$cp-bg-secondary};
   --cp-text-primary: #{$cp-text-primary};
@@ -36,4 +55,23 @@
   --rgba-dark-7: rgba(0, 0, 0, 0.7);
   --rgba-dark-8: rgba(0, 0, 0, 0.8);
   --rgba-dark-9: rgba(0, 0, 0, 0.9);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-text-primary;
+  background-color: $cp-bg-primary;
+  color: $cp-text-primary;
+  line-height: 1.6;
+  font-size: 14px;
+  @media (min-width: 640px) {
+    font-size: 16px;
+  }
 }
