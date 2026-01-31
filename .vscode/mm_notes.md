@@ -1,0 +1,8 @@
+--cp-bg-whatsapp: #{$cp-bg-whatsapp};
+  --cp-bg-call: #{$cp-bg-call};
+  --cp-bg-email: #{$cp-bg-email};
+  --cp-info: #{$cp-info};
+  --cp-success: #{$cp-success};
+  --cp-warning: #{$cp-warning};
+  --cp-error: #{$cp-error};
+  --cp-danger: #{$cp-danger};

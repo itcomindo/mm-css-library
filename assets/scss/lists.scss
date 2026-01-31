@@ -1,0 +1,22 @@
+// ingat! kita sudah melakukan reset (remove padding, margin dan box sizing) pada critical.scss sekarang kita tinggal styling untuk listnya saja.
+
+ul,
+ol {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+
+  &.lns {
+    // lns = list no style
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+    margin-block-start: 0;
+    margin-block-end: 0;
+    padding-inline-start: 0;
+  }
+
+  li {
+    margin-bottom: 0.2rem; // beri jarak bawah untuk setiap item list
+  }
+}

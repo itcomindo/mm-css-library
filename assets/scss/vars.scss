@@ -1,0 +1,65 @@
+// @remind Theme settings.
+$theme-name: "default"; // Ganti "default" dengan nama folder tema Anda.
+$theme-url: "/wp-content/themes/#{$theme-name}/";
+$theme-image-url: "#{$theme-url}assets/images/";
+
+// @remind Font settings.
+
+$theme-fonts-url: "#{$theme-url}assets/fonts/";
+$theme-font-name: "Plus Jakarta Sans";
+$theme-font-fallback: "sans-serif";
+$font-text-primary:
+  "#{$theme-font-name}",
+  #{$theme-font-fallback};
+$font-heading-primary:
+  "#{$theme-font-name}",
+  #{$theme-font-fallback};
+
+// @remind Container settings.
+$container-width: 1200px;
+
+// @remind Color palette.
+$cp-bg-primary: #ffffff;
+$cp-bg-secondary: #f9f9f9;
+$cp-text-primary: #121212;
+$cp-text-secondary: #555555;
+$cp-bg-whatsapp: linear-gradient(45deg, #075e54, #128c7e, #075e54);
+$cp-bg-call: linear-gradient(45deg, #d32f2f, #f44336, #d32f2f);
+$cp-bg-email: linear-gradient(45deg, #1976d2, #2196f3, #1976d2);
+$cp-info: #1976d2;
+$cp-success: #388e3c;
+$cp-warning: #fbc02d;
+$cp-error: #d32f2f;
+$cp-danger: #b00020;
+$cp-1-light: #202b42;
+$cp-1: #0b192e;
+$cp-1-dark: #091524;
+$cp-2-light: #baffff;
+$cp-2: #65ffda;
+$cp-2-dark: #008163;
+
+// @remind Define font locations.
+@font-face {
+  font-display: swap;
+  font-family: "#{$theme-font-name}";
+  font-style: normal;
+  font-weight: 400;
+  src: url("#{$theme-fonts-url}plus-jakarta-sans-v12-latin-regular.woff2")
+    format("woff2"); // Ganti nama font dan format sesuai kebutuhan Anda.
+}
+@font-face {
+  font-display: swap;
+  font-family: "#{$theme-font-name}";
+  font-style: normal;
+  font-weight: 600;
+  src: url("#{$theme-fonts-url}plus-jakarta-sans-v12-latin-600.woff2")
+    format("woff2"); // Ganti nama font dan format sesuai kebutuhan Anda.
+}
+@font-face {
+  font-display: swap;
+  font-family: "#{$theme-font-name}";
+  font-style: normal;
+  font-weight: 700;
+  src: url("#{$theme-fonts-url}plus-jakarta-sans-v12-latin-700.woff2")
+    format("woff2"); // Ganti nama font dan format sesuai kebutuhan Anda.
+}

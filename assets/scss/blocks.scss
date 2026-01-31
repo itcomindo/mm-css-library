@@ -1,0 +1,27 @@
+@use "vars" as *;
+
+section.section {
+  width: 100%;
+  &.sm {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+  &.md {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+  &.lg {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+  &.xl {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+.container {
+  max-width: #{$container-width};
+  margin: 0 auto;
+  padding: 0 1rem;
+}
